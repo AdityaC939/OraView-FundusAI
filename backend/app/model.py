@@ -33,7 +33,7 @@ class FundusClassifier(nn.Module):
 
     @property
     def gradcam_target_layer(self) -> nn.Module:
-        return self.backbone.conv_head
+        return self.backbone.bn2
 
 
 def load_checkpoint(path: str, device: torch.device) -> FundusClassifier:
